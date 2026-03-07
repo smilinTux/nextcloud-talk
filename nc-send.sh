@@ -1,10 +1,11 @@
 #!/bin/bash
 
 # Configuration
-NC_USER="chefboyrdave2.1"
-NC_PASS="6Xccz-LGPK5-RRPge-Q9XMw-HtpeX"
+NC_USER="lumina"
+NC_PASS="***REMOVED***"
 NC_URL="https://skhub.skstack01.gentistrust.com"
-NC_TOKEN="ipxwiuj9"
+# AI-Agents Room token for Lumina-genmgr1001 communication
+NC_TOKEN="gmdktqrf"
 
 MESSAGE="$1"
 
