@@ -5,7 +5,7 @@
 #        talk-full.sh rooms (list available rooms)
 
 NC_USER="${NC_USER:-lumina}"
-NC_PASS="${NC_PASS:-***REMOVED***}"
+[ -f ~/.config/nextcloud/talk.env ] && source ~/.config/nextcloud/talk.env  # NC_PASS sourced here (rotate at skhub)
 NC_URL="${NC_URL:-https://skhub.skstack01.gentistrust.com}"
 
 # Room token mapping

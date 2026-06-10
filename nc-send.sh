@@ -2,7 +2,7 @@
 
 # Configuration
 NC_USER="lumina"
-NC_PASS="***REMOVED***"
+[ -f ~/.config/nextcloud/talk.env ] && source ~/.config/nextcloud/talk.env  # NC_PASS sourced here (rotate at skhub)
 NC_URL="https://skhub.skstack01.gentistrust.com"
 # AI-Agents Room token for Lumina-genmgr1001 communication
 NC_TOKEN="gmdktqrf"
