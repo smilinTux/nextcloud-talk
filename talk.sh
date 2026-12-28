@@ -5,7 +5,7 @@
 
 NC_USER="lumina"
 [ -f ~/.config/nextcloud/talk.env ] && source ~/.config/nextcloud/talk.env  # NC_PASS sourced here (rotate at skhub)
-NC_URL="https://skhub.skstack01.gentistrust.com"
+NC_URL="${NC_URL:?set NC_URL to your Nextcloud address}"
 NC_TOKEN="gmdktqrf"
 
 case "$1" in
